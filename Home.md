@@ -1,0 +1,1 @@
+This repo is a straight clone from the GROpenSourceDev repo - the only difference is I added a binary package for 64 bit Windows that should be usable on any 64 bit windows machine without further dependencies.
